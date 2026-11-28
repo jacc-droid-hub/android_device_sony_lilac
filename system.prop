@@ -5,11 +5,6 @@ ro.vendor.usb.pid_suffix=1F4
 # Skip HDR Tone map on Lilac
 sys.hwc_disable_hdr=1
 
-### RADIO
-# This will be set by loading
-# /oem/system-properties/config.prop
-# ro.telephony.default_network=9
-
 ### API
 # First released API level
 ro.product.first_api_level=26
