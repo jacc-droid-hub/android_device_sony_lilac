@@ -25,8 +25,6 @@ PRODUCT_BRAND := Sony
 PRODUCT_MODEL := G8441
 PRODUCT_MANUFACTURER := Sony
 
-PRODUCT_PRODUCT_PROPERTIES += ro.vendor.pif_path=/vendor/etc/pif.json
-
 PRODUCT_GMS_CLIENTID_BASE := android-sony-mobile
 
 ifneq ($(LINEAGE_DEV_CERTIFICATE),)
