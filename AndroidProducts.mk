@@ -14,6 +14,13 @@
 # limitations under the License.
 #
 
+# One branch builds both LineageOS 17.1 and RR-Q: offer the product whose vendor config exists.
+ifneq ($(wildcard vendor/rr/config/common_full_phone.mk),)
+PRODUCT_MAKEFILES := \
+    $(LOCAL_DIR)/rr_lilac.mk \
+    $(LOCAL_DIR)/lilac.mk
+else
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_lilac.mk \
     $(LOCAL_DIR)/lilac.mk
+endif
