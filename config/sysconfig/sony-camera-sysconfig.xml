@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The stock camera starts a status service in CameraCommon (com.sonymobile.cameracommon). On stock
+     Sony whitelists CameraCommon from power save (sysconfig_somc_internal_whitelist.xml), which also
+     exempts it from Android's background service limits; without it the camera crashes on launch
+     ("Not allowed to start service ... CAMERA_STATUS_UPDATE"). -->
+<config>
+    <allow-in-power-save package="com.sonymobile.cameracommon" />
+</config>
