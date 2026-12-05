@@ -18,6 +18,11 @@ TARGET_BOOTANIMATION_HALF_RES := true
 ### LINEAGE
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
+# Cromite webview on microG builds (WITH_GMS=true; RR sets it for FOSS builds in the line above)
+ifeq ($(WITH_GMS),true)
+$(call inherit-product-if-exists, vendor/cromite/config.mk)
+endif
+
 ## Device identifier. This must come after all inclusions
 PRODUCT_NAME := lineage_lilac
 PRODUCT_DEVICE := lilac
