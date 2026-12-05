@@ -7,3 +7,9 @@ persist.vendor.radio.block_allow_data=1
 # Ultra-Dim
 vendor.ultra_dim.default=17500
 vendor.ultra_dim.low=5000
+
+# XperiaParts charge profile: FG aging profiles 0 (4380 mV) .. 4 (4245 mV)
+ro.vendor.xperiaparts.aging.node=/sys/class/power_supply/bms/device/batt_aging_level
+ro.vendor.xperiaparts.aging.min=4
+ro.vendor.xperiaparts.aging.max_mv=4380
+ro.vendor.xperiaparts.aging.min_mv=4245
