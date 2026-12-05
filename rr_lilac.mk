@@ -25,7 +25,7 @@ $(call inherit-product-if-exists, vendor/cromite/config.mk)
 PRODUCT_NAME := rr_lilac
 PRODUCT_DEVICE := lilac
 PRODUCT_BRAND := Sony
-PRODUCT_MODEL := G8441
+PRODUCT_MODEL := Xperia XZ1 Compact
 PRODUCT_MANUFACTURER := Sony
 
 PRODUCT_GMS_CLIENTID_BASE := android-sony-mobile
