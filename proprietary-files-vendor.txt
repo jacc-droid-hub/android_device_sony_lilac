@@ -730,14 +730,15 @@ vendor/lib64/lib_fpc_tac_shared.so
 # FINGERPRINT_EXTENSION
 vendor/lib64/com.fingerprints.extension@1.0.so
 
-# IDD
-vendor/lib/libidd.so
+# IDD (Sony usage/crash data collector): no daemon or HAL shipped; libidd and its HAL
+# interface replaced by a no-op stub (yoshino-common libidd/)
+#vendor/lib/libidd.so
 vendor/lib/libprotobuf-c.so
-vendor/lib/vendor.semc.system.idd@1.0.so
-vendor/lib64/libidd.so
+#vendor/lib/vendor.semc.system.idd@1.0.so
+#vendor/lib64/libidd.so
 vendor/lib64/libprotobuf-c-idd.so
 vendor/lib64/libprotobuf-c.so
-vendor/lib64/vendor.semc.system.idd@1.0.so
+#vendor/lib64/vendor.semc.system.idd@1.0.so
 
 # Util lib used by e.g. libthermal_engine.so & libcameralight.so
 vendor/lib/libsys-utils.so
