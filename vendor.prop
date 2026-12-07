@@ -13,3 +13,6 @@ ro.vendor.xperiaparts.aging.node=/sys/class/power_supply/bms/device/batt_aging_l
 ro.vendor.xperiaparts.aging.min=4
 ro.vendor.xperiaparts.aging.max_mv=4380
 ro.vendor.xperiaparts.aging.min_mv=4245
+
+# XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
+ro.vendor.xperiaparts.stock_density=320
