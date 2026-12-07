@@ -16,3 +16,7 @@ ro.vendor.xperiaparts.aging.min_mv=4245
 
 # XperiaParts: stock screen density (Display density switch, stock-size unlock pattern)
 ro.vendor.xperiaparts.stock_density=320
+
+# Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
+ro.vendor.recovery.usb.vid=0x0FCE
+ro.vendor.recovery.usb.adb.pid=0x01F4
