@@ -2,6 +2,11 @@
 ## device/sony/yoshino-common/proprietary-files.txt.
 ## Unless pinned and noted otherwise, they are from Xperia XZ1 Compact (47.2.A.11.228).
 
+# CAMERA_APP (density- and device-specific builds)
+-priv-app/ArtFilterCamera-xhdpi-release/ArtFilterCamera-xhdpi-release.apk
+-priv-app/CameraCommon/CameraCommon.apk
+-priv-app/SoundPhotoCamera-xhdpi-release/SoundPhotoCamera-xhdpi-release.apk
+
 # FFU
 lib/firmware/ufs/01AD-483238553632333031414D5220202020-D003.bin:etc/firmware/ufs/01AD-483238553632333031414D5220202020-D003.bin
 
