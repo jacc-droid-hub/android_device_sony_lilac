@@ -45,6 +45,10 @@ TARGET_USE_CUSTOM_POWERHINT := true
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/config/power/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
 
+### Touch: stock's per-phone ClearPad config (touch.pressure.scale differs between phones)
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/config/idc/clearpad.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/clearpad.idc
+
 ### Stock camera: whitelist CameraCommon like stock (see the file)
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/config/sysconfig/sony-camera-sysconfig.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/sony-camera-sysconfig.xml
