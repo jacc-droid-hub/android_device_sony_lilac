@@ -20,7 +20,7 @@ ro.vendor.xperiaparts.stock_density=320
 
 # Recovery adb/sideload USB IDs: Sony's, as Android uses (see bootable/recovery etc/init.rc)
 ro.vendor.recovery.usb.vid=0x0FCE
-ro.vendor.recovery.usb.adb.pid=0x01F4
+ro.vendor.recovery.usb.adb.pid=0x31F4
 
 # Sony USB product ID suffix (0x<mode>1F4): yoshino-common's USB configs and XperiaParts USB
 # mass storage build their product IDs from it
