@@ -14,7 +14,7 @@
 # limitations under the License.
 
 ### INHERIT FROM YOSHINO-COMMON
-include device/sony/yoshino-common/BoardConfigPlatform.mk
+include device/sony/yoshino-common/BoardConfigCommon.mk
 include vendor/sony/lilac/BoardConfigVendor.mk
 
 DEVICE_PATH := device/sony/lilac
