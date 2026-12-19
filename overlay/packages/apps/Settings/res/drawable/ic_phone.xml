@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Xperia XZ1 Compact's front (65 x 129 mm, 4.6" 16:9 screen), for the phone
+     pictures in Resurrection tools; generated from the phone's measurements -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="650dp"
+    android:height="1290dp"
+    android:viewportWidth="650.0"
+    android:viewportHeight="1290.0">
+  <path
+      android:fillColor="#323232"
+      android:pathData="M60.0,0.0h530.0a60.0,60.0 0,0 1,60.0,60.0v1170.0a60.0,60.0 0,0 1,-60.0,60.0h-530.0a60.0,60.0 0,0 1,-60.0,-60.0v-1170.0a60.0,60.0 0,0 1,60.0,-60.0z"/>
+  <path
+      android:fillColor="#111111"
+      android:pathData="M38.6,135.8h572.8v1018.3h-572.8z"/>
+</vector>
