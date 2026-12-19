@@ -613,10 +613,6 @@ vendor/lib64/libthermalioctl.so
 vendor/lib64/vendor.semc.hardware.thermal@1.0.so
 
 # TIME
-vendor/app/TimeService/TimeService.apk
-vendor/bin/time_daemon
-vendor/lib/libtime_genoff.so
-vendor/lib64/libtime_genoff.so
 
 # TOUCHSCREEN
 vendor/firmware/touch_module_id_0xf0.img
