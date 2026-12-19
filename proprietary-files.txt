@@ -236,7 +236,7 @@ vendor/etc/audio_platform_info.xml
 vendor/etc/audio_policy_volumes.xml
 
 # From G8441_Customized DE_47.2.A.11.228-R3C, increase headset volume
-vendor/etc/mixer_paths_tasha.xml|bb660d3ced04bb223d95408c5fb602f0d39b8323
+vendor/etc/mixer_paths_tasha.xml|735976ba4a019387165dd3c5bfff278f7c5c2937
 
 # AUDIO_EFFECTS
 vendor/etc/sony_effect/clearphase_sp_param.bin
