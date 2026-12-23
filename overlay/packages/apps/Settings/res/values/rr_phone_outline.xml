@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Resurrection tools' phone pictures in the Xperia XZ1 Compact's proportions -->
+<!-- Resurrection tools' phone pictures in the Xperia XZ1 Compact's proportions, on its side -->
 <resources>
-    <dimen name="ambient_light_preview_layout_height">300dp</dimen>
-    <dimen name="ambient_light_preview_layout_width">151dp</dimen>
+    <dimen name="ambient_light_preview_layout_height">130dp</dimen>
+    <dimen name="ambient_light_preview_layout_width">258dp</dimen>
 </resources>
