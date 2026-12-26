@@ -419,8 +419,8 @@ vendor/bin/charge_service
 vendor/bin/chargemon
 vendor/bin/chargemon_shutdown
 
-# CNSS_WIFI
-vendor/bin/cnss-daemon
+# CNSS_WIFI (cnss-daemon from the XA2, H3123 50.2.A.3.77: no longer uses a freed policy table)
+vendor/bin/cnss-daemon|adfcb178c6b4ac41d3efc677d734e70a7ee4c496
 
 # DISPLAY
 vendor/etc/qdcm_calib_data_5.xml
