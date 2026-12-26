@@ -1,7 +1,7 @@
 [
   {
-    "repository": "jacc-droid-hub/android_kernel_sony_msm8998",
-    "target_path": "kernel/sony/msm8998"
+    "repository": "jacc-droid-hub/android_kernel_sony_msm-4.4",
+    "target_path": "kernel/sony/msm-4.4"
   },
   {
     "repository": "jacc-droid-hub/android_device_sony_yoshino-common",
